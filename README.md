@@ -1,4 +1,4 @@
-# 🎬 CastCall — Casting Call & Audition Portal
+﻿# 🎬 CastCall — Casting Call & Audition Portal
 
 A full-stack web app where **directors post casting calls** and **actors build a profile and apply for auditions**.
 Each application gets an automatic **skill match score** and an **age-range check**, so directors see the best-fit actors first.
@@ -77,4 +77,9 @@ cd backend && mvn verify
 Covers the matching logic and the full actor → director flow, including role checks and "a director cannot touch another director's call".
 
 ## 📸 Screenshots
-_Add screenshots here (docs/ folder)._
+![Casting calls](docs/calls.png)
+
+![Apply result](docs/apply.png)
+
+![Director dashboard](docs/director.png)
+
